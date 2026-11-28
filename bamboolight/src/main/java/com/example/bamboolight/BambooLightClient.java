@@ -105,7 +105,7 @@ public class BambooLightClient implements ClientModInitializer {
         if (NEEDS_LIGHT.isEmpty()) return;
 
         var camera = client.gameRenderer.getCamera();
-        Vec3d camPos = camera.getPos();
+        Vec3d camPos = camera.getCameraPos();
         double yaw = Math.toRadians(camera.getYaw());
         double pitch = Math.toRadians(camera.getPitch());
 
