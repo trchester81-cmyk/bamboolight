@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "bamboolight",
+  "version": "${version}",
+  "name": "Bamboo Light",
+  "description": "Shows a light bulb above bamboo that needs a light source to grow.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.bamboolight.BambooLightClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
